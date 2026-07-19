@@ -1,0 +1,48 @@
+{
+  "name": "priority-hints-codemod",
+  "version": "1.0.0",
+  "description": "A dependency-free codemod that applies resource-priority best practices (fetchpriority, lazy loading, decoding, preload/preconnect) to HTML, Next.js, Nuxt/Vue and Astro templates.",
+  "keywords": [
+    "codemod",
+    "fetchpriority",
+    "priority-hints",
+    "lcp",
+    "core-web-vitals",
+    "performance",
+    "lazy-loading",
+    "preload",
+    "preconnect",
+    "nextjs",
+    "nuxt",
+    "astro",
+    "html",
+    "web-performance"
+  ],
+  "license": "MIT",
+  "author": "Network Priority",
+  "homepage": "https://www.network-priority.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/network-priority/priority-hints-codemod"
+  },
+  "bugs": {
+    "url": "https://github.com/network-priority/priority-hints-codemod/issues"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "priority-hints-codemod": "bin/priority-hints-codemod"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}

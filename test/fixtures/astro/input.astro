@@ -1,0 +1,23 @@
+---
+import { Image } from "astro:assets";
+import heroImage from "../assets/hero.png";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Astro Priority Demo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto" />
+  </head>
+  <body>
+    <section class="hero">
+      <Image src={heroImage} alt="Hero illustration" width={1440} height={720} />
+    </section>
+    <main>
+      <img src="/img/photo.jpg" alt="A photo" width="900" height="600" />
+    </main>
+    <footer>
+      <img class="icon" src="/img/badge.svg" alt="Badge" width="32" height="32" />
+    </footer>
+  </body>
+</html>

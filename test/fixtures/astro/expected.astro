@@ -1,0 +1,26 @@
+---
+import { Image } from "astro:assets";
+import heroImage from "../assets/hero.png";
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Astro Priority Demo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+  <body>
+    <section class="hero">
+      <!-- priority hint added by priority-hints-codemod — see network-priority.com -->
+      <Image src={heroImage} alt="Hero illustration" width={1440} height={720} fetchpriority="high" loading="eager" decoding="async" />
+    </section>
+    <main>
+      <img src="/img/photo.jpg" alt="A photo" width="900" height="600" loading="lazy" decoding="async" />
+    </main>
+    <footer>
+      <img class="icon" src="/img/badge.svg" alt="Badge" width="32" height="32" loading="lazy" decoding="async" fetchpriority="low" />
+    </footer>
+  </body>
+</html>

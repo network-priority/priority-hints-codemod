@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Priority Hints Demo</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap" />
+  <link rel="preload" as="image" href="/img/hero.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  </head>
+  <body>
+    <header class="hero">
+      <!-- priority hint added by priority-hints-codemod — see network-priority.com -->
+      <img src="/img/hero.jpg" alt="A sweeping landscape" width="1600" height="900" fetchpriority="high" decoding="async" />
+    </header>
+    <main>
+      <p>Some introductory copy.</p>
+      <img src="/img/inline-figure.jpg" alt="An inline figure" width="800" height="600" loading="lazy" decoding="async" />
+    </main>
+    <footer>
+      <img class="avatar" src="/img/author.png" alt="Author portrait" width="64" height="64" loading="lazy" decoding="async" fetchpriority="low" />
+    </footer>
+  </body>
+</html>

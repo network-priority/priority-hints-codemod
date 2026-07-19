@@ -1,0 +1,11 @@
+#!/usr/bin/env node
+'use strict';
+
+const { run } = require('../src/cli.js');
+
+try {
+  process.exitCode = run(process.argv.slice(2));
+} catch (err) {
+  process.stderr.write('Unexpected error: ' + (err && err.stack ? err.stack : err) + '\n');
+  process.exitCode = 1;
+}
